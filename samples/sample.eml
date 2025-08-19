@@ -1,0 +1,12 @@
+From: attacker@evil.com
+To: victim@target.com
+Subject: Urgent password reset
+
+Hello,
+
+Your account has been compromised. Click the link below to reset your password:
+
+http://malicious-login.evil/reset
+
+Regards,
+Fake Security Team

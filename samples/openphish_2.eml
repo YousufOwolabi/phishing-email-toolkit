@@ -1,0 +1,10 @@
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+From: security@bank.com
+To: victim@target.com
+Subject: Security Alert 2
+
+RGVhciB1c2VyLAoKV2UgZGV0ZWN0ZWQgdW51c3VhbCBhY3Rpdml0eSBvbiB5b3VyIGFjY291bnQu
+IFBsZWFzZSB2ZXJpZnkgaW1tZWRpYXRlbHk6Cmh0dHBzOi8vc2VydmljZXNwdS5xdWVzdC91cy9p
+bmRleC5odG1sCgpGYWlsdXJlIHRvIGFjdCBtYXkgcmVzdWx0IGluIHN1c3BlbnNpb24uCg==

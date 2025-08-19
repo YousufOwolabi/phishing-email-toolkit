@@ -1,0 +1,4 @@
+beautifulsoup4
+requests
+markdown2
+jinja2
